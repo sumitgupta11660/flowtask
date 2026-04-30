@@ -1,0 +1,48 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #0d0d0f;
+  --surface: #16161a;
+  --surface-2: #1e1e24;
+  --border: #2a2a32;
+  --text: #e8e8f0;
+  --text-muted: #6b6b80;
+  --accent: #7c6af7;
+  --accent-dim: #2d2650;
+  --todo: #4a9eff;
+  --todo-dim: #162040;
+  --progress: #f7a84a;
+  --progress-dim: #2e1f08;
+  --done: #4ade80;
+  --done-dim: #0c2518;
+  --cancelled: #6b6b80;
+  --cancelled-dim: #1a1a22;
+  --danger: #f76a6a;
+  --radius: 10px;
+  --font-display: 'Syne', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+  --font-mono: 'DM Mono', monospace;
+}
+
+html, body, #root {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: var(--font-body);
+}
+
+input, textarea, select {
+  font-family: var(--font-body);
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
